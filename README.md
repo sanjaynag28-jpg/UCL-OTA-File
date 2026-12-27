@@ -6,7 +6,7 @@
 
 <br/><br/>
 
-<a href="https://sanjaynag28-jpg.github.io/UCL-OTA-File/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20OPEN%201--CLICK%20DOWNLOAD%20PORTAL-059669?style=for-the-badge" height="48" alt="Open 1-Click Download Portal" /></a>
+<a href="https://sanjaynag28-jpg.github.io/UCL-OTA-File/"><img src="./cta-button.svg" width="540" alt="Open 1-Click Download Portal" /></a>
 
 <br/>
 
