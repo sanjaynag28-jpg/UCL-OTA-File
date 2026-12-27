@@ -270,6 +270,10 @@
         const assets = rel.assets || [];
         const primary = assets.find(a => /\.zip$/i.test(a.name)) || assets[0];
         if (primary) {
+          const verMatch = primary.name.match(/(\d+(?:\.\d+){2,}(?:-\d+)?)/);
+          if (verMatch) {
+            document.getElementById('verVal').textContent = verMatch[1];
+          }
           document.getElementById('dlBtn').href = primary.browser_download_url;
           document.getElementById('dlBtn').textContent = `⬇️ Download ${primary.name}`;
           if (primary.size) {

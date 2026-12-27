@@ -10,7 +10,11 @@
 
 <br/>
 
-<sub>📦 <a href="https://github.com/sanjaynag28-jpg/UCL-OTA-File/releases"><b>All UCL Versions &amp; Releases</b></a> &nbsp;•&nbsp; Direct &amp; Unlimited GitHub CDN</sub>
+<sub>📦 <b>Latest OTA Version:</b> <code>3.3.4.2.228-1</code> (<code>client-ota-3.3.4.2.228-1-windows-32.zip</code>)</sub>
+
+<br/>
+
+<sub>🗂️ <a href="https://github.com/sanjaynag28-jpg/UCL-OTA-File/releases"><b>All UCL Versions &amp; Releases</b></a> &nbsp;•&nbsp; Direct &amp; Unlimited GitHub CDN</sub>
 
 </div>
 
