@@ -6,11 +6,7 @@
 
 <br/><br/>
 
-<a href="https://sanjaynag28-jpg.github.io/UCL-OTA-File/"><img src="./cta-button.svg" width="540" alt="Open 1-Click Download Portal" /></a>
-
-<br/>
-
-<sub>📦 <b>Latest OTA Version:</b> <code>3.3.4.2.228-1</code> (<code>client-ota-3.3.4.2.228-1-windows-32.zip</code>)</sub>
+<a href="https://sanjaynag28-jpg.github.io/UCL-OTA-File/"><img src="./cta-button.svg" width="580" alt="Open 1-Click Download Portal" /></a>
 
 <br/>
 
