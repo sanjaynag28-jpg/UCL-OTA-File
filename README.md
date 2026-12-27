@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://sanjaynag28-jpg.github.io/UCL-OTA-File/">
-  <img src="./banner.svg" alt="UCL OTA File - Aadhaar UCL / ECMP OTA Hub" width="100%" />
+  <img src="./banner.svg?v=2" alt="UCL OTA File - Aadhaar UCL / ECMP OTA Hub" width="100%" />
 </a>
 
 <br/><br/>
 
-<a href="https://sanjaynag28-jpg.github.io/UCL-OTA-File/"><img src="./cta-button.svg" width="580" alt="Open 1-Click Download Portal" /></a>
+<a href="https://sanjaynag28-jpg.github.io/UCL-OTA-File/"><img src="./cta-button.svg?v=2" width="580" alt="Open 1-Click Download Portal" /></a>
 
 <br/>
 
